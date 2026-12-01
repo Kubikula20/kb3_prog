@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Vytváření tlačítek</title>
+</head>
+<body>
+
+    <div id="kontejner">
+        <button onclick="vytvorTlacitko()">
+            Klikni na mě
+        </button>
+    </div>
+
+    <script>
+        function vytvorTlacitko() {
+            const noveTlacitko = document.createElement("button");
+
+            noveTlacitko.textContent = "Další tlačítko";
+            noveTlacitko.onclick = function() {
+                vytvorTlacitko();
+            };
+        }
+    </script>
+
+</body>
+</html>
