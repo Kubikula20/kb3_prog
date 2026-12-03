@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rgb</title>
+</head>
+<body>
+<div id = "blok" style="width: 500px; height: 500px;">
+</div>
+
+<button onclick="zmenbarvu('red')">r</button>
+<button onclick="zmenbarvu('green')">g</button>
+<button onclick="zmenbarvu('blue')">b</button>
+<button onclick="zmenbarvu('purple')">p</button>
+<button onclick="zmenbarvu('orange')">o</button>
+<button onclick="zmenbarvu('cyan')">c</button>
+
+<script>
+function zmenbarvu(color) {
+document.getElementById("blok").style.backgroundColor
+= color;
+
+}
+
+</script>
+</body>
+</html>

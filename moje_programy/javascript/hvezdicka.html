@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hvezdicky</title>
+</head>
+<body>
+
+<button onclick="pridat()">+</button>
+<button onclick="odebrat()">-</button>
+
+<p id="hvezdy"></p>
+
+<script>
+let pocet = 0;
+
+function pridat() {
+    if (pocet < 5) {
+        pocet++;
+    }
+    zobrazit();
+}
+
+function odebrat() {
+    if (pocet > 0) {
+        pocet--;
+    }
+    zobrazit();
+}
+
+function zobrazit() {
+    let hvezdy = "";
+
+    for (let i = 0; i < pocet; i++) {
+        hvezdy += "⭐";
+    }
+
+    document.getElementById("hvezdy").innerHTML = hvezdy;
+}
+</script>
+
+</body>
+</html>
